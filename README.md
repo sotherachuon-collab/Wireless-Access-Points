@@ -1,5 +1,48 @@
 # Wireless-Access-Points
-Project Tame 
+👤 1
+Introduction
+What is a Wireless Access Point?
+Explain:
+
+-What is an AP?
+-Why do we need it?
+-Common examples
+👤 2
+How AP Works
+How an AP connects devices + AP as a hub
+Explain: 
+
+Wireless device sends data
+AP receives it
+AP forwards it to the network
+AP allows multiple wireless devices to connect
+👤 3
+Wireless Router
+3 functions of a wireless router
+Explain:
+
+Router
+Switch
+Wireless Access Point
+👤 4
+AP Configuration
+Basic settings required to configure an AP
+Explain:
+
+SSID
+IP address
+Channel
+Security mode
+Wi-Fi password
+👤 5
+Wi-Fi Frequencies
+2.4 GHz vs 5 GHz vs 6 GHz
+👤 6
+Wireless Security
+WEP, WPA, WPA2, WPA3
+👤 7
+SSID & Conclusion
+Multiple SSIDs vs single SSID + conclusion 
 # **ប្រធានបទទី២៖ Wireless Access Points (AP)**
 
 **អត្ថបទសម្រាប់ធ្វើបទបង្ហាញ និងស្រាវជ្រាវ**
